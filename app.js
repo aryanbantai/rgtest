@@ -547,7 +547,7 @@ document.getElementById('nav-home').addEventListener('click', () => switchView('
 document.getElementById('nav-about').addEventListener('click', () => switchView('about'));
 
 // Authentication Logic
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
 
 document.getElementById('show-register').addEventListener('click', (e) => {
     e.preventDefault();
